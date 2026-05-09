@@ -1,0 +1,13 @@
+flask
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+scikit-learn
+transformers
+torch
+plotly
+networkx
+textblob
+nltk
+flask-cors
